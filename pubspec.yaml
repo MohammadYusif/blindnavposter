@@ -1,0 +1,36 @@
+name: blind_assist
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2  # must match what flutter_localizations pins
+
+  # Flutter packages
+  cupertino_icons: ^1.0.2
+  camera: ^0.10.5+9
+  web_socket_channel: ^2.4.0
+  flutter_tts: ^3.8.1
+  image: ^4.1.3
+  http: ^1.2.1
+  just_audio: ^0.9.38
+  path_provider: ^2.1.3
+  auto_size_text: ^3.0.0
+  speech_to_text: ^6.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

@@ -1,0 +1,110 @@
+# ───────── OS / Editors ─────────
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ───────── ML/Models (if any) ─────────
+*.pt
+*.pth
+*.onnx
+*.pb
+*.h5
+*.ckpt
+*.ckpt.index
+
+# ───────── Flutter/Dart ─────────
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+**/build/
+flutter_*.log
+
+# Generated plugin registrants (all platforms)
+**/GeneratedPluginRegistrant.*
+**/generated_plugin_registrant.*
+
+# Keep lockfile for apps (recommended)
+# (Do NOT ignore pubspec.lock for apps)
+# pubspec.lock
+
+# ───────── Android ─────────
+android/.gradle/
+android/local.properties
+android/**/captures/
+*.keystore
+*.keystore.*
+*.jks
+*.apk
+*.aab
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ───────── iOS / macOS ─────────
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/App.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/.last_build_id
+ios/Flutter/ephemeral/
+ios/.symlinks/
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Flutter/ephemeral/
+macos/Runner/GeneratedPluginRegistrant.*
+**/*.xcuserstate
+**/*.xcscmblueprint
+*.ipa
+
+# ───────── Linux / Windows (Flutter desktop) ─────────
+linux/flutter/ephemeral/
+linux/flutter/generated_plugin_registrant.*
+windows/flutter/ephemeral/
+windows/flutter/generated_plugin_registrant.*
+
+# ───────── Web (if used) ─────────
+web/.dart_tool/
+web/build/
+
+# ───────── Python / FastAPI backend ─────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+# if your backend has its own build dir, it's already covered by **/build/
+.venv/
+venv/
+env/
+ENV/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+logs/
+*.log
+
+# ───────── Env / Secrets / Keys ─────────
+.env
+.env.*
+!.env.example
+secrets.*
+*.pem
+*.key
+*.crt
+*.p12
+
+# ───────── Optional (uncomment if you don't want to commit Firebase files) ─────────
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist.env
+.env.*
